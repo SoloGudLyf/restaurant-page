@@ -1,4 +1,3 @@
-import foodImage from "./foods.png";
 export function pageLoad() {
   const content = document.querySelector("#content");
   content.textContent = "";
